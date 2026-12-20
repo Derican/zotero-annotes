@@ -1,12 +1,13 @@
 {
   "compilerOptions": {
     "experimentalDecorators": true,
-    "module": "commonjs",
+    "module": "esnext",
+    "moduleResolution": "bundler",
     "target": "ES2016",
     "resolveJsonModule": true,
-    "skipDefaultLibCheck": true,
+    "skipLibCheck": true,
     "strict": true
   },
   "include": ["src", "typings", "node_modules/zotero-types"],
-  "exclude": ["build", "addon"]
+  "exclude": ["build", "addon", "src/modules/examples.ts"]
 }
